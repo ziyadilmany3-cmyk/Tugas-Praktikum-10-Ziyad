@@ -1,0 +1,6 @@
+Skenario,age,sex,bmi,children,smoker,region,Tujuan
+1,35,male,27.0,2,no,southeast,Input normal
+2,19,female,27.9,0,yes,southwest,Input normal perokok
+3,50,male,30.0,3,no,northwest,Input normal nonperokok
+4,45,female,35.0,2,yes,southeast,Input normal BMI tinggi dan perokok
+5,0,male,27.0,1,no,northeast,Validasi usia tidak valid

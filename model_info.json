@@ -1,0 +1,20 @@
+{
+  "algorithm": "LinearRegression",
+  "dataset": "Medical Cost Personal Dataset (Insurance)",
+  "rows": 1338,
+  "features": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region"
+  ],
+  "target": "charges",
+  "mae": 4181.194473753652,
+  "rmse": 5796.284659276274,
+  "r2": 0.7835929767120722,
+  "scikit_learn": "1.6.1",
+  "pandas": "2.2.3",
+  "joblib": "1.6.0"
+}
